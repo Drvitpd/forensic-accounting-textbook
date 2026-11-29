@@ -246,7 +246,8 @@ idx = f'''<!DOCTYPE html><html lang="th"><head><meta charset="utf-8"><meta name=
 <h2>รายการแอป</h2>
 <div class="card"><span class="tag">บทที่ 1</span><b><a href="ch01.html">แอป 01 จำแนกงานนิติวิทยา</a></b><br>การบัญชีนิติวิทยาและวิชาชีพ · จำแนกงานตาม SSFS · เลือกทีม · ประเมินเหตุอันควรสงสัย</div>
 <div class="card"><span class="tag">บทที่ 2</span><b><a href="ch02.html">แอป 02 จากปัจจัยสู่สมมติฐาน</a></b><br>ทฤษฎีการทุจริตและอาชญาวิทยา · จำแนกข้อเท็จจริงตามปัจจัย · สัญญาณเตือนที่ตรวจได้ · เขียนสมมติฐานการทุจริต</div>
-<p class="lead">แอปของบทที่ 3 ถึง 16 จะเพิ่มตามลำดับเมื่อแต่ละบทผ่านการตรวจ</p></main>
+<div class="card"><span class="tag">บทที่ 3</span><b><a href="ch03.html">แอป 03 จากข้อเท็จจริงสู่องค์ประกอบความผิด</a></b><br>กฎหมาย มาตรฐาน และจรรยาบรรณ · จับคู่ข้อเท็จจริงกับองค์ประกอบความผิด · ตัวนับเวลาตามกฎหมาย · ผังตัดสินใจ NOCLAR</div>
+<p class="lead">แอปของบทที่ 4 ถึง 16 จะเพิ่มตามลำดับเมื่อแต่ละบทผ่านการตรวจ</p></main>
 <footer>เนื้อหาเป็นการถอดความของคณะผู้เขียน ไม่ใช่ถ้อยคำของมาตรฐาน · กิจการ บุคคล และตัวเลขในแอปเป็นสมมติ<br>ดร.วิทยา อรุณศิริเพ็ชร และ อาจารย์พงษ์ธร ดวงปัญญา · Dr.VIT &amp; PD</footer>
 <script>const GATE_HASH='{GATE_HASH}';const $=s=>document.querySelector(s);
 async function sha(s){{const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}}
@@ -259,6 +260,6 @@ $('#go').onclick=tryGate;$('#code').addEventListener('keydown',e=>{{if(e.key==='
 (ROOT.parent / 'docs/index.html').write_text(skin(idx.replace('__LOGO__', LOGO)), encoding='utf-8')
 import qrcode
 (ROOT.parent / 'docs/qr').mkdir(exist_ok=True)
-for name, url in [('ch01', BASE + 'ch01.html'), ('ch02', BASE + 'ch02.html'), ('index', BASE)]:
+for name, url in [('ch01', BASE + 'ch01.html'), ('ch02', BASE + 'ch02.html'), ('ch03', BASE + 'ch03.html'), ('index', BASE)]:
     qrcode.make(url, border=1, box_size=12).save(ROOT.parent / f'docs/qr/{name}.png')
 print('index + qr ok')
