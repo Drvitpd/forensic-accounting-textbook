@@ -36,7 +36,7 @@ const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({'&
 const store={get(k){try{return JSON.parse(localStorage.getItem('fa04.'+k))}catch(e){return null}},set(k,v){try{localStorage.setItem('fa04.'+k,JSON.stringify(v))}catch(e){}if(k!=='tab'){const a=document.querySelector('#tabs [aria-selected=true]');if(a)tabs(a.dataset.k)}}};
 __GATEJS__
 /* ---------- tabs ---------- */
-const TABS=[['m1','1','ตัวคำนวณช่วงความเสียหาย'],['m2','2','คัดแยกการยกเลิกใบขาย'],['m3','3','ผังตัดสินใจ'],['quiz','?','แบบทดสอบ'],['self','%','ประเมินตนเอง'],['gloss','ก','อภิธานศัพท์']];
+const TABS=[['m1','1','ตัวคำนวณช่วงความเสียหาย'],['m2','2','คัดแยกการยกเลิกรายการขาย'],['m3','3','ผังตัดสินใจ'],['quiz','?','แบบทดสอบ'],['self','%','ประเมินตนเอง'],['gloss','ก','อภิธานศัพท์']];
 function doneOf(k){const st=store.get(k)||{};
  if(k==='m1')return !!(store.get('m1'));
  if(k==='m2')return D.voids.every(v=>st[v.id]&&st[v.id].checked);
@@ -95,7 +95,7 @@ function m1(){const C=D.calc;const p=Object.assign({bm:C.bm,disc:C.disc,shn:C.sh
 }
 /* ---------- module 2 ---------- */
 function m2(){const st=store.get('m2')||{};const V=D.voids,K=D.CAT;
- let h=hd('โมดูล 2 จาก 3','คัดแยกการยกเลิกใบขาย','ใบขายที่ยกเลิก 20 รายการนี้สุ่มจากคลังขอนแก่นปี 25X1 (สมมติ) จัดแต่ละรายการเป็น ปกติ น่าสงสัย หรือต้องหาหลักฐานเพิ่ม แล้วกดตรวจคำตอบ แอปบอกเหตุผลจากเวลาที่ยกเลิกและเอกสารประกอบ',['LO 4.4','หัวข้อ 4.5.3 และ 4.5.4','ผลงาน: รายการทดสอบใน FA-4.2'])+`
+ let h=hd('โมดูล 2 จาก 3','คัดแยกการยกเลิกรายการขาย','ใบกำกับภาษีที่ยกเลิก 20 รายการนี้สุ่มจากคลังขอนแก่นปี 25X1 (สมมติ) จัดแต่ละรายการเป็น ปกติ น่าสงสัย หรือต้องหาหลักฐานเพิ่ม แล้วกดตรวจคำตอบ แอปบอกเหตุผลจากเวลาที่ยกเลิกและเอกสารประกอบ',['LO 4.4','หัวข้อ 4.5.3 และ 4.5.4','ผลงาน: รายการทดสอบใน FA-4.2'])+`
  <div class="box o">สมมติว่าคลังปิดยอดเงินสดประจำวันเวลา 17:00 น. คำว่า "น่าสงสัย" ในโมดูลนี้หมายถึงรายการที่ควรเลือกทดสอบก่อน เช่น ขอคำยืนยันจากลูกค้า ไม่ได้หมายความว่าบุคคลใดกระทำผิด</div>`;
  V.forEach((v,i)=>{const a=st[v.id]||{};const done=a.checked;const ok=a.v===v.a;
   h+=`<div class="card"><span class="tag">${v.id}</span><span class="mini">${v.date} · ยกเลิกเวลา ${v.t} น. · ${esc(v.user)} · ${v.amt.toLocaleString('th-TH')} บาท · ${v.ch}</span><p>เอกสารประกอบ: ${esc(v.doc)}</p>
