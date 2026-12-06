@@ -106,7 +106,7 @@ function show(k){tabs(k);store.set('tab',k);({m1,m2,m3,quiz,self,gloss})[k]();wi
 const CLS={inv:'งานสืบสวน',lit:'งานสนับสนุนคดีความ',none:'ไม่ใช่ทั้งสองประเภท (ปิดเรื่องหรือเป็นงานป้องกัน)'};
 const YN=v=>v?'ใช่':'ไม่ใช่';
 function m1(){const st=store.get('m1')||{};
- let h=`<h2>โมดูล 1 จำแนกงานตามผังงานภาพที่ 1.2</h2><p class="lead">ตอบคำถามตามลำดับของผังงานกับงานสมมติ 8 งาน แล้วกดตรวจคำตอบ แอปจะบอกคำตอบและเหตุผลตาม SSFS ฉบับที่ 1</p>
+ let h=`<h2>โมดูล 1 จำแนกงานตามผังงานภาพที่ 1.1</h2><p class="lead">ตอบคำถามตามลำดับของผังงานกับงานสมมติ 8 งาน แล้วกดตรวจคำตอบ แอปจะบอกคำตอบและเหตุผลตาม SSFS ฉบับที่ 1</p>
  <div class="box o">คำถามที่ 1 เป็นจุดใช้ดุลยพินิจ สำหรับงานที่เริ่มจากข้อพิพาทซึ่งไม่เกี่ยวกับการทุจริต ให้ถือว่าข้อพิพาทเป็นจุดเริ่มต้นของงานแทนเหตุอันควรสงสัย (บทสรุป LO 1.2) คำถามที่ 3 เรื่องผู้ปฏิบัติอยู่ในโมดูล 2</div>`;
  D.m1.forEach((j,i)=>{const a=st[j.id]||{};const done=a.checked;
   const q=(key,txt,opts)=>`<div class="q">${txt}</div><div class="row">${opts.map(([v,l])=>`<button class="btn ${a[key]===v?'on':''}" data-j="${j.id}" data-key="${key}" data-v="${v}" ${done?'disabled':''}>${l}</button>`).join('')}</div>`;
@@ -184,7 +184,7 @@ function m3(){const f=store.get('m3')||{};const ck=f.ck||[];
  F.forEach(([k,l])=>h+=`<tr><td>${l}</td><td><textarea data-m3="${k}">${esc(f[k]||'')}</textarea></td></tr>`);
  h+=`</table></div><h3>ทบทวนก่อนส่ง</h3>${D.m3_checks.map((c,i)=>`<label class="ck"><input type="checkbox" data-ck="${i}" ${ck.includes(i)?'checked':''}> ${esc(c)}</label>`).join('')}
  <p id="m3s"></p><div class="row noprint"><button class="btn" onclick="print()">พิมพ์แบบ FA-1.1</button></div>
- <div class="box r">ข้อควรระวัง: แบบนี้บันทึกว่ามีเหตุพอจะสืบสวนต่อหรือไม่ ไม่ใช่ข้อสรุปว่าบุคคลใดกระทำผิด (SSFS ฉบับที่ 1 ย่อหน้า 10 และตารางที่ 1.9)</div>
+ <div class="box r">ข้อควรระวัง: แบบนี้บันทึกว่ามีเหตุพอจะสืบสวนต่อหรือไม่ ไม่ใช่ข้อสรุปว่าบุคคลใดกระทำผิด (SSFS ฉบับที่ 1 และตารางที่ 1.9)</div>
  <div class="box g">ใช้แบบนี้ประกอบกรณีศึกษาที่ 3 และรายการตรวจ 1.1 ข้อ 1</div>
  <p style="font-size:13px;color:var(--mut)">เลขที่แบบ FA-1.1 · เวอร์ชัน 0.1 · พฤศจิกายน 2569 · แบบเป็นแนวทางขั้นต่ำ ผู้ปฏิบัติควรใช้ความระมัดระวังเยี่ยงผู้ประกอบวิชาชีพและปรับตามลักษณะงาน</p>`;
  $('#main').innerHTML=h;
@@ -252,7 +252,7 @@ idx = f'''<!DOCTYPE html><html lang="th"><head><meta charset="utf-8"><meta name=
 <div class="card"><span class="tag">บทที่ 6</span><b><a href="ch06.html">แอป 06 คัดกรองการคอร์รัปชันในการจัดซื้อ</a></b><br>การคอร์รัปชันและการจัดซื้อจัดจ้าง · ตัวคัดกรองใบเสนอราคา · จับคู่ความเกี่ยวข้อง · ของขวัญและค่ารับรอง</div>
 <p class="lead">แอปของบทที่ 4 ถึง 16 จะเพิ่มตามลำดับเมื่อแต่ละบทผ่านการตรวจ</p></main>
 <footer>เนื้อหาเป็นการถอดความของคณะผู้เขียน ไม่ใช่ถ้อยคำของมาตรฐาน · กิจการ บุคคล และตัวเลขในแอปเป็นสมมติ<br>ดร.วิทยา อรุณศิริเพ็ชร และ อาจารย์พงษ์ธร ดวงปัญญา · Dr.VIT &amp; PD</footer>
-<script>const GATE_HASH='{GATE_HASH}';const $=s=>document.querySelector(s);
+<script>const GATE_HASH='';const $=s=>document.querySelector(s);
 async function sha(s){{const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}}
 function okGate(){{$('#gate').classList.add('hide')}}
 (function(){{let v=null;try{{v=localStorage.getItem('fa.gate')||sessionStorage.getItem('fa.gate')}}catch(e){{}}if(v===GATE_HASH)okGate()}})();
