@@ -6,7 +6,7 @@ from theme import skin, CSS as THEME_CSS
 ROOT = pathlib.Path(__file__).parent
 d = json.load(open(ROOT / 'data/ch01.json'))
 m = json.load(open(ROOT / 'data/ch01_modules.json'))
-GATE_CODE = 'FA2569'  # รหัสชั่วคราว รอผู้เขียนกำหนด
+GATE_CODE = 'LOCKED-BY-CHAPTER'  # หน้ากั้นเดิมถูกตัดออกโดย site/lock_apps.py แอปล็อกด้วยรหัสรายบท (ไม่เก็บรหัสใน repo)
 GATE_HASH = hashlib.sha256(GATE_CODE.upper().encode()).hexdigest()
 DATA = json.dumps({**d, **m}, ensure_ascii=False)
 import base64
@@ -242,7 +242,7 @@ idx = f'''<!DOCTYPE html><html lang="th"><head><meta charset="utf-8"><meta name=
 <header><div class="k">ตำราเล่มนี้</div><h1>แอปประจำเล่ม การบัญชีนิติวิทยา</h1>
 <p>Forensic Accounting · ดร.วิทยา อรุณศิริเพ็ชร และ อาจารย์พงษ์ธร ดวงปัญญา</p></header>
 <main><h2>วิธีใช้คู่กับตำรา</h2>
-<p>แต่ละบทมีแอปฝึกที่ใช้ข้อมูลชุดเดียวกับตำรา พร้อมเฉลยและเหตุผลของแบบทดสอบปรนัย แบบประเมินตนเองตาม LO และอภิธานศัพท์ ผู้อ่านควรทำแบบทดสอบในเล่มให้ครบก่อนเปิดเฉลยในแอป</p>
+<p>แต่ละบทมีแอปฝึกที่ใช้ข้อมูลชุดเดียวกับตำรา พร้อมเฉลยและเหตุผลของแบบทดสอบปรนัย แบบประเมินตนเองตาม LO และอภิธานศัพท์ ผู้อ่านควรทำแบบทดสอบในเล่มให้ครบก่อนเปิดเฉลยในแอป แอปแต่ละบทใช้รหัสเข้าแอปของบทนั้น ซึ่งพิมพ์ไว้ในหัวข้อแอปประจำบทของบทนั้น รหัสของบทหนึ่งเปิดแอปบทอื่นไม่ได้</p>
 <h2>รายการแอป</h2>
 <div class="card"><span class="tag">บทที่ 1</span><b><a href="ch01.html">แอป 01 จำแนกงานนิติวิทยา</a></b><br>การบัญชีนิติวิทยาและวิชาชีพ · จำแนกงานตาม SSFS · เลือกทีม · ประเมินเหตุอันควรสงสัย</div>
 <div class="card"><span class="tag">บทที่ 2</span><b><a href="ch02.html">แอป 02 จากปัจจัยสู่สมมติฐาน</a></b><br>ทฤษฎีการทุจริตและอาชญาวิทยา · จำแนกข้อเท็จจริงตามปัจจัย · สัญญาณเตือนที่ตรวจได้ · เขียนสมมติฐานการทุจริต</div>
@@ -260,7 +260,8 @@ $('#eye').onclick=()=>{{const i=$('#code');i.type=i.type==='password'?'text':'pa
 async function tryGate(){{const c=$('#code').value.replace(/[\\s-]/g,'').toUpperCase();const h=await sha(c);
  if(h===GATE_HASH){{try{{($('#rem').checked?localStorage:sessionStorage).setItem('fa.gate',h)}}catch(e){{}}okGate()}}else{{$('#err').textContent='รหัสไม่ถูกต้อง โปรดดูรหัสที่พิมพ์ไว้ในตำรา'}}}}
 $('#go').onclick=tryGate;$('#code').addEventListener('keydown',e=>{{if(e.key==='Enter')tryGate()}});</script></body></html>'''
-(ROOT.parent / 'docs/index.html').write_text(skin(idx.replace('__LOGO__', LOGO)), encoding='utf-8')
+_idx = skin(idx.replace('__LOGO__', LOGO)).replace('if(v===GATE_HASH)okGate()', 'okGate()')  # หน้ารวมแอปไม่ล็อก แต่ละแอปล็อกด้วยรหัสของบท (site/lock_apps.py)
+(ROOT.parent / 'docs/index.html').write_text(_idx, encoding='utf-8')
 import qrcode
 (ROOT.parent / 'docs/qr').mkdir(exist_ok=True)
 for name, url in [('ch01', BASE + 'ch01.html'), ('ch02', BASE + 'ch02.html'), ('ch03', BASE + 'ch03.html'), ('ch04', BASE + 'ch04.html'), ('ch05', BASE + 'ch05.html'), ('ch06', BASE + 'ch06.html'), ('index', BASE)]:

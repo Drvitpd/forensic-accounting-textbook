@@ -13,7 +13,7 @@ GATE_JS = src1[src1.index('/* ---------- gate ---------- */'):src1.index('/* ---
 COMMON = app4[app4.index('/* ---------- quiz ---------- */'):app4.index("show(store.get('tab')||'m1');")]
 COMMON = COMMON.replace("'LO 4.1 ถึง 4.5'", "'LO 5.1 ถึง 5.5'").replace("hd('บทที่ 4'", "hd('บทที่ 5'")
 d = json.load(open(ROOT / f'data/ch{NN}.json')); m = json.load(open(ROOT / f'data/ch{NN}_modules.json'))
-GATE_HASH = hashlib.sha256('FA2569'.encode()).hexdigest()
+GATE_HASH = hashlib.sha256(b'LOCKED-BY-CHAPTER').hexdigest()  # หน้ากั้นเดิมถูกตัดออกโดย site/lock_apps.py
 DATA = json.dumps({**d, **m}, ensure_ascii=False)
 LOGO = 'data:image/png;base64,' + base64.b64encode(open(ROOT / 'img/logo_q.png', 'rb').read()).decode()
 EXTRA_CSS = '<style>.opt.sel{border-color:var(--navy);background:var(--b1)}.warn{color:#8a2f25;font-weight:600}input[type=range]{width:100%;max-width:520px;display:block}.keys{display:flex;gap:8px;flex-wrap:wrap}.keys label{border:1px solid var(--line);border-radius:8px;padding:6px 10px;background:#fff}</style>'

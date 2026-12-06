@@ -119,7 +119,7 @@ footer{max-width:760px;margin:0 auto;padding:18px 16px 110px;color:var(--mut);fo
 <header><div class="k">ตำราเล่มนี้</div><h1>แอปประจำเล่ม การบัญชีนิติวิทยา</h1>
 <p>Forensic Accounting · ดร.วิทยา อรุณศิริเพ็ชร และ อาจารย์พงษ์ธร ดวงปัญญา</p></header>
 <main><h2>วิธีใช้คู่กับตำรา</h2>
-<p>แต่ละบทมีแอปฝึกที่ใช้ข้อมูลชุดเดียวกับตำรา พร้อมเฉลยและเหตุผลของแบบทดสอบปรนัย แบบประเมินตนเองตาม LO และอภิธานศัพท์ ผู้อ่านควรทำแบบทดสอบในเล่มให้ครบก่อนเปิดเฉลยในแอป</p>
+<p>แต่ละบทมีแอปฝึกที่ใช้ข้อมูลชุดเดียวกับตำรา พร้อมเฉลยและเหตุผลของแบบทดสอบปรนัย แบบประเมินตนเองตาม LO และอภิธานศัพท์ ผู้อ่านควรทำแบบทดสอบในเล่มให้ครบก่อนเปิดเฉลยในแอป แอปแต่ละบทใช้รหัสเข้าแอปของบทนั้น ซึ่งพิมพ์ไว้ในหัวข้อแอปประจำบทของบทนั้น รหัสของบทหนึ่งเปิดแอปบทอื่นไม่ได้</p>
 <h2>รายการแอป</h2>
 <div class="card"><span class="tag">บทที่ 1</span><b><a href="ch01.html">แอป 01 จำแนกงานนิติวิทยา</a></b><br>การบัญชีนิติวิทยาและวิชาชีพ · จำแนกงานตาม SSFS · เลือกทีม · ประเมินเหตุอันควรสงสัย</div>
 <div class="card"><span class="tag">บทที่ 2</span><b><a href="ch02.html">แอป 02 จากปัจจัยสู่สมมติฐาน</a></b><br>ทฤษฎีการทุจริตและอาชญาวิทยา · จำแนกข้อเท็จจริงตามปัจจัย · สัญญาณเตือนที่ตรวจได้ · เขียนสมมติฐานการทุจริต</div>
@@ -129,10 +129,10 @@ footer{max-width:760px;margin:0 auto;padding:18px 16px 110px;color:var(--mut);fo
 <div class="card"><span class="tag">บทที่ 6</span><b><a href="ch06.html">แอป 06 คัดกรองการคอร์รัปชันในการจัดซื้อ</a></b><br>การคอร์รัปชันและการจัดซื้อจัดจ้าง · ตัวคัดกรองใบเสนอราคา · จับคู่ความเกี่ยวข้อง · ของขวัญและค่ารับรอง</div>
 <p class="lead">แอปของบทที่ 4 ถึง 16 จะเพิ่มตามลำดับเมื่อแต่ละบทผ่านการตรวจ</p></main>
 <footer>เนื้อหาเป็นการถอดความของคณะผู้เขียน ไม่ใช่ถ้อยคำของมาตรฐาน · กิจการ บุคคล และตัวเลขในแอปเป็นสมมติ<br>ดร.วิทยา อรุณศิริเพ็ชร และ อาจารย์พงษ์ธร ดวงปัญญา · Dr.VIT &amp; PD</footer>
-<script>const GATE_HASH='c4389fc97f380001819ec264a4777dc2f14492873419969acb50d8c8edd16ea3';const $=s=>document.querySelector(s);
+<script>const GATE_HASH='';const $=s=>document.querySelector(s);
 async function sha(s){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
 function okGate(){$('#gate').classList.add('hide')}
-(function(){let v=null;try{v=localStorage.getItem('fa.gate')||sessionStorage.getItem('fa.gate')}catch(e){}if(v===GATE_HASH)okGate()})();
+(function(){let v=null;try{v=localStorage.getItem('fa.gate')||sessionStorage.getItem('fa.gate')}catch(e){}okGate()})();
 $('#eye').onclick=()=>{const i=$('#code');i.type=i.type==='password'?'text':'password';$('#eye').textContent=i.type==='password'?'แสดง':'ซ่อน'};
 async function tryGate(){const c=$('#code').value.replace(/[\s-]/g,'').toUpperCase();const h=await sha(c);
  if(h===GATE_HASH){try{($('#rem').checked?localStorage:sessionStorage).setItem('fa.gate',h)}catch(e){}okGate()}else{$('#err').textContent='รหัสไม่ถูกต้อง โปรดดูรหัสที่พิมพ์ไว้ในตำรา'}}

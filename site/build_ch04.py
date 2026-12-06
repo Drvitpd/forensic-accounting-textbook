@@ -9,7 +9,7 @@ CSS = THEME_CSS
 GATE = src[src.index('<div id="gate">'):src.index('<div class="brand">')].replace('แอป 01 จำแนกงานนิติวิทยา', 'แอป 04 ประมาณช่วงความเสียหายจากหลักฐานทางอ้อม')
 GATE_JS = src[src.index('/* ---------- gate ---------- */'):src.index('/* ---------- tabs ---------- */')]
 d = json.load(open(ROOT / 'data/ch04.json')); m = json.load(open(ROOT / 'data/ch04_modules.json'))
-GATE_CODE = 'FA2569'  # รหัสชั่วคราว รอผู้เขียนกำหนด
+GATE_CODE = 'LOCKED-BY-CHAPTER'  # หน้ากั้นเดิมถูกตัดออกโดย site/lock_apps.py แอปล็อกด้วยรหัสรายบท (ไม่เก็บรหัสใน repo)
 GATE_HASH = hashlib.sha256(GATE_CODE.upper().encode()).hexdigest()
 DATA = json.dumps({**d, **m}, ensure_ascii=False)
 LOGO = 'data:image/png;base64,' + base64.b64encode(open(ROOT / 'img/logo_q.png', 'rb').read()).decode()
