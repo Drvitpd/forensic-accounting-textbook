@@ -30,7 +30,7 @@ label{display:block;margin:10px 0;font-size:14px}button{margin-top:6px;width:100
 <label><input type="checkbox" onchange="c.type=this.checked?'text':'password'"> แสดงรหัส</label>
 <label><input type="checkbox" id="rm"> จำรหัสในเครื่องนี้</label>
 <button onclick="go()">เปิดแอป</button><div class="err" id="e"></div>
-<div class="f">แอปทำงานในเบราว์เซอร์ ไม่ส่งข้อมูลออกจากเครื่อง · © 2569 ดร.วิทยา อรุณศิริเพ็ชร และ อาจารย์พงษ์ธร ดวงปัญญา</div></div>
+<div class="f">แอปทำงานในเบราว์เซอร์ ไม่ส่งข้อมูลออกจากเครื่อง · © 2569 ดร.วิทยา อรุณศิริเพ็ชร อาจารย์พงษ์ธร ดวงปัญญา อาจารย์วิไล วัชรชัยสิริกุล และ รศ.ดร.อรุษ คงรุ่งโชค</div></div>
 <script>
 const P={s:"${b64(salt)}",i:"${b64(iv)}",d:"${b64(ct)}"},K="app-code-${PREFIX}-${NN}";
 const u=s=>Uint8Array.from(atob(s),x=>x.charCodeAt(0));

@@ -2,7 +2,7 @@
 
 Forensic Accounting
 
-ดร.วิทยา อรุณศิริเพ็ชร และ อาจารย์พงษ์ธร ดวงปัญญา
+ดร.วิทยา อรุณศิริเพ็ชร อาจารย์พงษ์ธร ดวงปัญญา อาจารย์วิไล วัชรชัยสิริกุล และ รศ.ดร.อรุษ คงรุ่งโชค
 Dr. Wittaya Arunsiripetch and Phongtorn Doungphanya
 
 เว็บ · https://drvitpd.github.io/forensic-accounting-textbook/

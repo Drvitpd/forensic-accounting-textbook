@@ -83,7 +83,7 @@ footer{max-width:860px;margin:0 auto;padding:16px;color:var(--mut);font-size:13p
 <p>ใช้ราว 30 นาที · ฝึก LO 1.3 และ LO 1.5 · อ่านหัวข้อ 1.4 และ 1.6 ก่อน</p>
 <nav role="tablist" id="tabs"></nav></header>
 <main id="main"></main>
-<footer>เนื้อหาเป็นการถอดความของคณะผู้เขียน ไม่ใช่ถ้อยคำของมาตรฐาน · กิจการ บุคคล และตัวเลขในแอปเป็นสมมติ · ฉบับต้นแบบ v0.1 พฤศจิกายน 2569<br>ดร.วิทยา อรุณศิริเพ็ชร และ อาจารย์พงษ์ธร ดวงปัญญา · Dr.VIT &amp; PD</footer>
+<footer>เนื้อหาเป็นการถอดความของคณะผู้เขียน ไม่ใช่ถ้อยคำของมาตรฐาน · กิจการ บุคคล และตัวเลขในแอปเป็นสมมติ · ฉบับต้นแบบ v0.1 พฤศจิกายน 2569<br>ดร.วิทยา อรุณศิริเพ็ชร อาจารย์พงษ์ธร ดวงปัญญา อาจารย์วิไล วัชรชัยสิริกุล และ รศ.ดร.อรุษ คงรุ่งโชค · Dr.VIT &amp; PD</footer>
 
 <script>
 const D=__DATA__, GATE_HASH='__HASH__';
@@ -240,7 +240,7 @@ idx = f'''<!DOCTYPE html><html lang="th"><head><meta charset="utf-8"><meta name=
 {gate.replace('แอป 01 จำแนกงานนิติวิทยา','แอปประจำเล่ม การบัญชีนิติวิทยา')}
 <div class="brand"><img src="__LOGO__" alt="Dr.VIT &amp; PD"><span>แอปประจำเล่ม<br>การบัญชีนิติวิทยา</span></div>
 <header><div class="k">ตำราเล่มนี้</div><h1>แอปประจำเล่ม การบัญชีนิติวิทยา</h1>
-<p>Forensic Accounting · ดร.วิทยา อรุณศิริเพ็ชร และ อาจารย์พงษ์ธร ดวงปัญญา</p></header>
+<p>Forensic Accounting · ดร.วิทยา อรุณศิริเพ็ชร อาจารย์พงษ์ธร ดวงปัญญา อาจารย์วิไล วัชรชัยสิริกุล และ รศ.ดร.อรุษ คงรุ่งโชค</p></header>
 <main><h2>วิธีใช้คู่กับตำรา</h2>
 <p>แต่ละบทมีแอปฝึกที่ใช้ข้อมูลชุดเดียวกับตำรา พร้อมเฉลยและเหตุผลของแบบทดสอบปรนัย แบบประเมินตนเองตาม LO และอภิธานศัพท์ ผู้อ่านควรทำแบบทดสอบในเล่มให้ครบก่อนเปิดเฉลยในแอป แอปแต่ละบทใช้รหัสเข้าแอปของบทนั้น ซึ่งพิมพ์ไว้ในหัวข้อแอปประจำบทของบทนั้น รหัสของบทหนึ่งเปิดแอปบทอื่นไม่ได้</p>
 <h2>รายการแอป</h2>
@@ -250,9 +250,9 @@ idx = f'''<!DOCTYPE html><html lang="th"><head><meta charset="utf-8"><meta name=
 <div class="card"><span class="tag">บทที่ 4</span><b><a href="ch04.html">แอป 04 ประมาณช่วงความเสียหายจากหลักฐานทางอ้อม</a></b><br>การใช้สินทรัพย์ในทางที่ไม่เหมาะสม: เงินสดและสินทรัพย์อื่น · ตัวคำนวณช่วงความเสียหาย · คัดแยกการยกเลิกรายการขาย · ผังตัดสินใจ</div>
 <div class="card"><span class="tag">บทที่ 5</span><b><a href="ch05.html">แอป 05 ทดสอบวงจรจัดซื้อถึงจ่ายเงิน</a></b><br>การใช้สินทรัพย์ในทางที่ไม่เหมาะสม: การจ่ายเงินอันเป็นเท็จ · จับคู่ข้อมูลผู้ขายกับพนักงาน · ตัวคำนวณส่วนต่างราคา · จัดประเภทข้อกล่าวอ้าง</div>
 <div class="card"><span class="tag">บทที่ 6</span><b><a href="ch06.html">แอป 06 คัดกรองการคอร์รัปชันในการจัดซื้อ</a></b><br>การคอร์รัปชันและการจัดซื้อจัดจ้าง · ตัวคัดกรองใบเสนอราคา · จับคู่ความเกี่ยวข้อง · ของขวัญและค่ารับรอง</div>
-<div class="card"><span class="tag">บทที่ 7</span><b><a href="ch07.html">แอป 07 ทดสอบรายได้ปลายงวดและคำนวณ M-Score</a></b><br>การจัดทำรายงานทางการเงินที่ทุจริต · รายได้ปลายงวดตามสถานการณ์ · คำนวณ M-Score · จับคู่ข้อเท็จจริงกับแผนของ ACFE</div>
+<div class="card"><span class="tag">บทที่ 7</span><b><a href="ch07.html">แอป 07 ทดสอบรายได้ปลายงวดและคำนวณ M-Score</a></b><br>การจัดทำรายงานทางการเงินที่ทุจริต · รายได้ปลายงวดตามสถานการณ์ · คำนวณ M-Score · จับคู่ข้อเท็จจริงกับแผนของ ACFE</div><div class="card"><span class="tag">บทที่ 11</span><b><a href="ch11.html">แอป 11 วิธีพิสูจน์รายได้โดยอ้อมและทะเบียนพยานหลักฐาน</a></b><br>กระบวนการสืบสวนและพยานหลักฐาน · คำนวณรายได้ไม่ทราบแหล่งสามวิธีและทดสอบความไว · คำนวณค่าแฮช SHA-256 และสร้างทะเบียนพยานหลักฐาน</div>
 <p class="lead">แอปของบทที่ 4 ถึง 16 จะเพิ่มตามลำดับเมื่อแต่ละบทผ่านการตรวจ</p></main>
-<footer>เนื้อหาเป็นการถอดความของคณะผู้เขียน ไม่ใช่ถ้อยคำของมาตรฐาน · กิจการ บุคคล และตัวเลขในแอปเป็นสมมติ<br>ดร.วิทยา อรุณศิริเพ็ชร และ อาจารย์พงษ์ธร ดวงปัญญา · Dr.VIT &amp; PD</footer>
+<footer>เนื้อหาเป็นการถอดความของคณะผู้เขียน ไม่ใช่ถ้อยคำของมาตรฐาน · กิจการ บุคคล และตัวเลขในแอปเป็นสมมติ<br>ดร.วิทยา อรุณศิริเพ็ชร อาจารย์พงษ์ธร ดวงปัญญา อาจารย์วิไล วัชรชัยสิริกุล และ รศ.ดร.อรุษ คงรุ่งโชค · Dr.VIT &amp; PD</footer>
 <script>const GATE_HASH='';const $=s=>document.querySelector(s);
 async function sha(s){{const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}}
 function okGate(){{$('#gate').classList.add('hide')}}
@@ -265,6 +265,6 @@ _idx = skin(idx.replace('__LOGO__', LOGO)).replace('if(v===GATE_HASH)okGate()', 
 (ROOT.parent / 'docs/index.html').write_text(_idx, encoding='utf-8')
 import qrcode
 (ROOT.parent / 'docs/qr').mkdir(exist_ok=True)
-for name, url in [('ch01', BASE + 'ch01.html'), ('ch02', BASE + 'ch02.html'), ('ch03', BASE + 'ch03.html'), ('ch04', BASE + 'ch04.html'), ('ch05', BASE + 'ch05.html'), ('ch06', BASE + 'ch06.html'), ('ch07', BASE + 'ch07.html'), ('index', BASE)]:
+for name, url in [('ch01', BASE + 'ch01.html'), ('ch02', BASE + 'ch02.html'), ('ch03', BASE + 'ch03.html'), ('ch04', BASE + 'ch04.html'), ('ch05', BASE + 'ch05.html'), ('ch06', BASE + 'ch06.html'), ('ch07', BASE + 'ch07.html'), ('ch11', BASE + 'ch11.html'), ('index', BASE)]:
     qrcode.make(url, border=1, box_size=12).save(ROOT.parent / f'docs/qr/{name}.png')
 print('index + qr ok')
