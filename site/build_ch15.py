@@ -21,8 +21,8 @@ EXTRA_CSS = '<style>.ok{color:#2e6b3a;font-weight:600}.opt.sel{border-color:var(
 
 COMMON = COMMON.replace('<span style="color:var(--mut)">(${esc(g.en)})</span>','${g.en?`<span style="color:var(--mut)">(${esc(g.en)})</span>`:\'\'}')
 assert 'g.en?' in COMMON
-COMMON = COMMON.replace('หลักฐาน: ${esc(r.evidence)}','${esc(r.evidence)}').replace('เรียงตามอักษรไทย','เรียงตามลำดับในบท')
-assert 'หลักฐาน: ${esc(r.evidence)}' not in COMMON and 'เรียงตามลำดับในบท' in COMMON
+COMMON = COMMON.replace('หลักฐาน: ${esc(r.evidence)}','${esc(r.evidence)}')
+assert 'หลักฐาน: ${esc(r.evidence)}' not in COMMON
 MODS = open(ROOT / 'mods15.js',encoding='utf-8').read()
 
 page = r'''<!DOCTYPE html>

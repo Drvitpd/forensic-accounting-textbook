@@ -20,6 +20,7 @@ LOGO = 'data:image/png;base64,' + base64.b64encode(open(ROOT / 'img/logo_q.png',
 EXTRA_CSS = '<style>.ok{color:#2e6b3a;font-weight:600}.opt.sel{border-color:var(--navy);background:var(--b1)}.warn{color:#8a2f25;font-weight:600}input[type=range]{width:100%;max-width:520px;display:block}.keys{display:flex;gap:8px;flex-wrap:wrap}.keys label{border:1px solid var(--line);border-radius:8px;padding:6px 10px;background:#fff}.grid2 select,.fld select{font:inherit;padding:6px;border:1px solid var(--line);border-radius:6px;background:#fff}.btn[disabled]{opacity:.5;cursor:not-allowed}code{font-size:12px}#t1 td,#t3 td{font-size:14px}.wide{min-width:640px}#t0 input,#t0 select{font:inherit;font-size:14px;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:#fff}#t0 [data-f=ev]{min-width:210px}#t0 [data-f=sys]{width:76px}#t0 [data-f=t]{width:108px;font-variant-numeric:tabular-nums}#t0 [data-f=skew]{width:80px}#t0 select{min-width:120px}.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:4px 16px}</style>'
 
 COMMON = COMMON.replace('<span style="color:var(--mut)">(${esc(g.en)})</span>','${g.en?`<span style="color:var(--mut)">(${esc(g.en)})</span>`:\'\'}')
+COMMON = COMMON.replace('หลักฐาน: ${esc(r.evidence)}','${esc(r.evidence)}')
 assert 'g.en?' in COMMON
 MODS = open(ROOT / 'mods08.js',encoding='utf-8').read()
 

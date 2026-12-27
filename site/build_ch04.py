@@ -165,7 +165,7 @@ function self(){const st=store.get('self')||{};const n=D.selfcheck.filter(r=>st[
 }
 /* ---------- glossary ---------- */
 function gloss(){let h=hd('บทที่ 4','อภิธานศัพท์',`ศัพท์ ${D.glossary.length} คำ เรียงตามอักษรไทย ค้นได้ทั้งคำไทยและอังกฤษ`)+`<input type="search" id="gs" placeholder="ค้นคำไทยหรืออังกฤษ"><div id="gl"></div>`;$('#main').innerHTML=h;
- const r=()=>{const s=$('#gs').value.trim().toLowerCase();$('#gl').innerHTML=D.glossary.filter(g=>!s||(g.th+g.en+g.def_).toLowerCase().includes(s)).map(g=>`<div class="card"><b>${esc(g.th)}</b> <span style="color:var(--mut)">(${esc(g.en)})</span><br>${esc(g.def_)}</div>`).join('')||'<p>ไม่พบคำที่ค้น</p>'};
+ const r=()=>{const s=$('#gs').value.trim().toLowerCase();$('#gl').innerHTML=[...D.glossary].sort((a,b)=>a.th.localeCompare(b.th,'th')).filter(g=>!s||(g.th+g.en+g.def_).toLowerCase().includes(s)).map(g=>`<div class="card"><b>${esc(g.th)}</b> <span style="color:var(--mut)">(${esc(g.en)})</span><br>${esc(g.def_)}</div>`).join('')||'<p>ไม่พบคำที่ค้น</p>'};
  $('#gs').oninput=r;r()}
 show(store.get('tab')||'m1');
 </script></body></html>'''
